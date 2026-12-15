@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 400"><style>
-.fall{animation:fall .55s cubic-bezier(.5,0,.8,.6) both}
-@keyframes fall{from{transform:translateY(var(--d))}}
-@media (prefers-reduced-motion:reduce){.fall{animation:none}}
-</style><rect width="60" height="400" fill="#0d0d0c"/><path d="M21 27l9 9 9-9" fill="none" stroke="#ff4d1f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="361.0" r="22" fill="#22211e"/><g class="fall" style="--d:-361px;animation-delay:0s"><circle cx="30" cy="361.0" r="22" fill="#ece8df"/></g><circle cx="30" cy="307.0" r="22" fill="#22211e"/><g class="fall" style="--d:-307px;animation-delay:0.7s"><circle cx="30" cy="307.0" r="22" fill="#ff4d1f"/></g><circle cx="30" cy="253.0" r="22" fill="#22211e"/><circle cx="30" cy="199.0" r="22" fill="#22211e"/><circle cx="30" cy="145.0" r="22" fill="#22211e"/><circle cx="30" cy="91.0" r="22" fill="#22211e"/></svg>
