@@ -1,23 +1,18 @@
-# After hours
+# Silverstone 2026
 
-The banner hides a couple of clues to the work below it. The car on the monitor links the scene to my Silverstone analysis, and the turbines on the ridge are a nod to my blade pitch research. The pizza is there for late-night debugging.
+The plot compares lap times for Charles Leclerc and Lewis Hamilton in the [race data](https://github.com/srohitsuryaa21/SOC-Silverstone-2026/blob/4e3d885d308c31fd28aac0c7fdce7c39634e6eff/data/processed/stint_laps.csv) from my [Silverstone project](https://github.com/srohitsuryaa21/SOC-Silverstone-2026).
 
-The [workspace illustration](assets/after-hours.png) was created with OpenAI image generation. The six project sprites are drawn separately in [Python](arcade.py). They're standalone SVGs with a small CSS animation each. Each image links directly to a repository.
+Both drivers were on medium tyres in their first stint. I skipped the standing start and took the next 20 laps, from lap 2 through lap 21. Every dot represents a lap. The lines connect consecutive observations without smoothing. Lower values mean faster laps.
 
-## Rebuild the six project tiles
+Hamilton’s only quicker lap in this window was lap 19. His 94.606 seconds beat Leclerc’s 94.660 by 0.054 seconds. The chart describes their pace over this window. Traffic, strategy and fuel load can also affect lap times, so it cannot tell us why the gap changed.
 
-Run these commands in a virtual environment with Python 3.11 or newer.
+## Reproduce the plot
+
+[The Python script](silverstone.py) contains the 40 lap times in integer milliseconds, transcribed from the `LapTimeSeconds` column. It uses the Manrope subset and vector drawing helpers in [studio.py](studio.py). Run with Python 3.11 or newer in a virtual environment.
 
 ```sh
 python -m pip install fonttools==4.63.0 brotli==1.2.0
-python arcade.py
-git diff --stat -- assets
+python silverstone.py
 ```
 
-Each character in a sprite represents one coloured pixel. The renderer groups neighbouring pixels into SVG paths. For type, it uses the bundled Manrope subset and the drawing functions in [studio.py](studio.py). The motion rules only run when the browser reports no preference for reduced motion.
-
-Edit `WORK` in [arcade.py](arcade.py) to change the labels, colours or illustration for each tile. Update the corresponding link, alt text and plain-text list in [README.md](README.md), then regenerate the artwork.
-
-## Earlier editions
-
-[Car 21](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/94508d45bfbcb981e0b5a543d0b012e28e110919) · [City at dusk](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/06ffc5bd9466e5ee1a3f4af6f914ce7b3b92f12e)
+The [light](assets/laps-light.svg) and [dark](assets/laps-dark.svg) versions use the same scales. The animation runs once. Browsers with reduced motion enabled show the completed chart immediately.
