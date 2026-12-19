@@ -1,24 +1,23 @@
-# Drawing car 21
+# After hours
 
-The number on the nose comes from my GitHub handle. The Silverstone project inspired the car, and the vermilion, ink and warm paper come from [my portfolio](https://rohitsuryaa.com).
+The banner hides a couple of clues to the work below it. The car on the monitor links the scene to my Silverstone analysis, and the turbines on the ridge are a nod to my blade pitch research. The pizza is there for late-night debugging.
 
-[studio.py](studio.py) draws the open-wheel racer from above. I drew one side of the suspension, wings and bodywork, mirrored those parts across the centreline, then added the cockpit and lettering. The painted kerbs repeat every 120 SVG units. Moving them by that distance creates a seamless loop while the car stays still.
+The [workspace illustration](assets/after-hours.png) was created with OpenAI image generation. The six project sprites are drawn separately in [Python](arcade.py). They're standalone SVGs with a small CSS animation each. Each image links directly to a repository.
 
-## Make the prints
+## Rebuild the six project tiles
 
-Run from this repository with Python 3.11 or newer in a virtual environment.
+Run these commands in a virtual environment with Python 3.11 or newer.
 
 ```sh
 python -m pip install fonttools==4.63.0 brotli==1.2.0
-python studio.py
+python arcade.py
 git diff --stat -- assets
 ```
 
-The script converts the bundled Manrope subset to paths. No web font, rendering service or account key is needed. A fixed seed keeps the asphalt texture stable. The README switches posters with a `picture` element. Motion only starts when the viewer's browser reports no reduced-motion preference.
+Each character in a sprite represents one coloured pixel. The renderer groups neighbouring pixels into SVG paths. For type, it uses the bundled Manrope subset and the drawing functions in [studio.py](studio.py). The motion rules only run when the browser reports no preference for reduced motion.
 
-| Drawing | Output |
-| --- | --- |
-| `poster()` and `car()` | [Light](assets/grid-light.svg) · [Dark](assets/grid-dark.svg) |
-| `panels()` | [GuardCart](assets/spend.svg) · [Laser trim](assets/laser.svg) · [Blade pitch](assets/pitch.svg) |
+Edit `WORK` in [arcade.py](arcade.py) to change the labels, colours or illustration for each tile. Update the corresponding link, alt text and plain-text list in [README.md](README.md), then regenerate the artwork.
 
-To change a project, update its illustration, destination and alt text together in [README.md](README.md). The earlier [skyline generator](paint.py) draws a separate set of files for the [city edition](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/06ffc5bd9466e5ee1a3f4af6f914ce7b3b92f12e).
+## Earlier editions
+
+[Car 21](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/94508d45bfbcb981e0b5a543d0b012e28e110919) · [City at dusk](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/06ffc5bd9466e5ee1a3f4af6f914ce7b3b92f12e)

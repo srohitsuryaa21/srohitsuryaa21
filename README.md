@@ -1,46 +1,47 @@
-<a href="https://github.com/srohitsuryaa21/SOC-Silverstone-2026">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srohitsuryaa21/srohitsuryaa21/main/assets/grid-dark.svg">
-    <img width="100%" src="assets/grid-light.svg" alt="Rohit Suryaa | Software developer and data scientist in Fulda, Germany. Open my Silverstone telemetry analysis.">
-  </picture>
-</a>
+<a href="https://rohitsuryaa.com"><img src="assets/after-hours.png" width="100%" alt="Rohit Suryaa · Software developer and data scientist. Visit my portfolio."></a>
 
 <p align="center">
-  <strong><a href="https://rohitsuryaa.com">Portfolio ↗</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://rohitsuryaa.com">Portfolio</a></strong> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/rohitsuryaa/">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:rohitsuryaas21@gmail.com">Email</a> &nbsp; · &nbsp;
   <a href="https://rohitsuryaa.com/resumes/Rohit-Suryaa-Saravanan-CV-EN.pdf">CV (EN)</a> &nbsp; · &nbsp;
   <a href="https://rohitsuryaa.com/resumes/Rohit-Suryaa-Saravanan-CV-DE.pdf">CV (DE)</a>
 </p>
 
-I'm **Rohit Suryaa Saravanan**, a software developer from Chennai studying for an MSc in Data Science at Hochschule Fulda. I work in **C#, Python and SQL**. I like problems with precise limits. Two of my favourites involve a $150 shopping budget and a sensor tolerance of ±0.1.
+I'm **Rohit Suryaa Saravanan**, a software developer from Chennai studying data science in Fulda, Germany. I build software that keeps AI agents within budget. On the data side, I've worked on everything from factory sensors to Formula 1 telemetry.
 
-## Selected work
+## Pick a project
 
 <p align="center">
-  <a href="https://github.com/srohitsuryaa21/guardcart"><img width="32%" src="assets/spend.svg" alt="GuardCart source code"></a>
-  <a href="https://rohitsuryaa.com/work/jumo-laser-trimming/"><img width="32%" src="assets/laser.svg" alt="JUMO laser trimming case study"></a>
-  <a href="https://github.com/srohitsuryaa21/windmill-pitch-prediction"><img width="32%" src="assets/pitch.svg" alt="Wind turbine blade pitch notebook"></a>
+<a href="https://github.com/srohitsuryaa21/guardcart"><img width="49%" src="assets/play-guardcart.svg" alt="GuardCart. Shopping agent with spending limits and PayPal approval."></a>
+<a href="https://github.com/srohitsuryaa21/luxury-concierge-agent"><img width="49%" src="assets/play-concierge.svg" alt="Luxury Concierge. Configure a car on budget with LangGraph."></a><br>
+<a href="https://github.com/srohitsuryaa21/supply-chain-forecasting"><img width="49%" src="assets/play-supply.svg" alt="Supply chain. Forecast weekly orders with SARIMA."></a>
+<a href="https://github.com/srohitsuryaa21/windmill-pitch-prediction"><img width="49%" src="assets/play-turbine.svg" alt="Blade pitch. Predict wind turbine angles with XGBoost."></a><br>
+<a href="https://github.com/srohitsuryaa21/rohitsuryaa.com"><img width="49%" src="assets/play-portfolio.svg" alt="Portfolio. Explore the source of my English and German site."></a>
+<a href="https://github.com/srohitsuryaa21/SOC-Silverstone-2026"><img width="49%" src="assets/play-silverstone.svg" alt="Silverstone. Test a tyre wear theory with FastF1."></a>
 </p>
 
-**[GuardCart](https://github.com/srohitsuryaa21/guardcart)** · Give a shopping agent $150 and see what happens when it tries to spend $178. TypeScript enforces the limit before the buyer approves payment in PayPal. [Try the demo ↗](https://guardcart.onrender.com)
+<details>
+<summary><strong>Six projects in plain text</strong> · Code, demos and findings</summary>
 
-**[JUMO laser trimming](https://rohitsuryaa.com/work/jumo-laser-trimming/)** · Our MSc team built a tool that recommends how much to trim a platinum temperature sensor. Operators can trace each recommendation back to the model that produced it.
+- **[GuardCart](https://github.com/srohitsuryaa21/guardcart)** · What happens when an AI shopper tries to spend $178 on a $150 budget? [Try the demo](https://guardcart.onrender.com) to see the checks before PayPal approval.
+- **[Luxury Concierge](https://github.com/srohitsuryaa21/luxury-concierge-agent)** · A LangGraph agent revises a car configuration when the quote exceeds the buyer's budget.
+- **[Supply chain forecasting](https://github.com/srohitsuryaa21/supply-chain-forecasting)** · Compare weekly forecasts and inventory decisions using more than 100,000 Olist orders.
+- **[Wind turbine control](https://github.com/srohitsuryaa21/windmill-pitch-prediction)** · I extended [our IEEE paper](https://doi.org/10.1109/ICEMCE57940.2023.10433983) with an XGBoost model that predicts blade pitch from ten-minute readings.
+- **[Portfolio source](https://github.com/srohitsuryaa21/rohitsuryaa.com)** · How I built [my bilingual site](https://rohitsuryaa.com) with Astro, TypeScript and GSAP.
+- **[Silverstone](https://github.com/srohitsuryaa21/SOC-Silverstone-2026)** · I used speed, throttle and distance to estimate battery deployment at the 2026 British Grand Prix. The estimate showed almost no linear relationship with tyre wear (**r = −0.04**).
 
-**[Wind turbine control](https://github.com/srohitsuryaa21/windmill-pitch-prediction)** · I extended [our IEEE paper](https://doi.org/10.1109/ICEMCE57940.2023.10433983) with an XGBoost model that predicts blade pitch from ten-minute readings and learns to correct its own errors.
+</details>
 
-## Behind the car
+## From the lab
 
-**Did using more battery power wear out tyres faster at Silverstone?** Public F1 telemetry leaves out battery charge, so I used speed, throttle and distance as clues to when drivers deployed power. Across the 2026 British Grand Prix weekend, I found almost no linear relationship with tyre wear (**r = −0.04**). [See the plot and assumptions →](https://github.com/srohitsuryaa21/SOC-Silverstone-2026#headline-result)
+**[How much should a laser trim a temperature sensor?](https://rohitsuryaa.com/work/jumo-laser-trimming/)** Our MSc team built a tool for JUMO that recommends a correction and lets operators trace it back to the model. On our evaluation data, **99.63%** of predictions landed within ±0.1 of the target, up from 82.40% for the linear baseline.
 
 <details>
-<summary><strong>Explore more builds</strong> · agents, forecasting, aviation and embedded systems</summary>
+<summary><strong>More builds</strong> · Aviation and embedded systems</summary>
 
-- [Luxury Concierge](https://github.com/srohitsuryaa21/luxury-concierge-agent) · A LangGraph agent revises a car configuration when the quote exceeds the budget.
-- [Supply chain forecasting](https://github.com/srohitsuryaa21/supply-chain-forecasting) · Compare weekly order forecasts and explore inventory decisions in Dash.
 - [Aviation delay ontology](https://github.com/srohitsuryaa21/aviation-delay-ontology) · Trace delays across 63,029 departures from Atlanta and Chicago with PySpark and Power BI.
-- [Vehicle controller](https://github.com/srohitsuryaa21/embedded-vehicle-control) · Test emergency stops and signal loss in a browser simulation.
-- [Portfolio source](https://github.com/srohitsuryaa21/rohitsuryaa.com) · How I built my bilingual site with Astro, TypeScript and GSAP.
+- [Vehicle controller](https://github.com/srohitsuryaa21/embedded-vehicle-control) · Test emergency stops, signal loss and resets in a browser simulation.
 
 </details>
 
@@ -55,4 +56,4 @@ I'm **Rohit Suryaa Saravanan**, a software developer from Chennai studying for a
 
 ---
 
-[How I drew this profile](SETUP.md) &nbsp; · &nbsp; [Visit the previous cityscape](https://github.com/srohitsuryaa21/srohitsuryaa21/blob/06ffc5bd9466e5ee1a3f4af6f914ce7b3b92f12e/README.md)
+[Behind the pixels](SETUP.md) &nbsp; · &nbsp; [Previous design](https://github.com/srohitsuryaa21/srohitsuryaa21/tree/94508d45bfbcb981e0b5a543d0b012e28e110919)
