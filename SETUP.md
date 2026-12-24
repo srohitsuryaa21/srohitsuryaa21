@@ -7,6 +7,8 @@ python -m pip install numpy scipy pillow
 python voyage.py          # or one part: splash, poster, chart
 ```
 
+The sailing game in [game](game) is one small page with no libraries. It runs on GitHub Pages and keeps the best score in the visitor’s browser. `python game/art.py` renders its sprites.
+
 The theme is a fan’s nod to One Piece, and all artwork is original. The lettering uses Goudy Old Style and Rockwell, which come with Windows and Office.
 
 Earlier versions of the profile are still in this folder. The notes below belong to one of them.

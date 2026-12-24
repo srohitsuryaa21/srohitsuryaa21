@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One last run · a small sailing game</title>
+<meta name="description" content="Steer the ship, grab the gold and mind the sea serpent.">
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#071d30;color:#fcecd0;font:18px/1.5 "Goudy Old Style","Palatino Linotype",Georgia,serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#hud{position:fixed;inset:0 0 auto;display:flex;gap:34px;padding:20px 28px;pointer-events:none;text-shadow:0 1px 6px #000a;font-size:20px;font-variant-numeric:tabular-nums}
+#hud b{font-size:30px;font-weight:600;margin-right:6px}#hud a{margin-left:auto;pointer-events:auto;color:inherit}
+#card{position:fixed;inset:0;display:grid;place-items:center;text-align:center;background:radial-gradient(#04101dc9,#04101d66 70%);cursor:pointer}
+#card[hidden]{display:none}h1{font-size:clamp(44px,7vw,84px);line-height:1;font-weight:600;margin:0 0 14px}p{margin:0 0 26px;color:#ecd2a4;font-size:22px}
+button{font:inherit;font-size:24px;font-weight:600;border:0;border-radius:99px;padding:12px 38px;background:#f3cd89;color:#141c28;cursor:pointer}button:hover{background:#ffdfa6}
+:focus-visible{outline:3px solid #fff;outline-offset:4px}small{display:block;margin-top:22px;color:#c9b48f;font-size:17px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Sailing game"></canvas>
+<div id="hud"><span><b id="d">0</b>miles</span><span><b id="g">0</b>gold</span><span><b id="best">0</b>best</span><a href="https://github.com/srohitsuryaa21">Back to the voyage</a></div>
+<div id="card"><div><h1 id="t">One last run</h1><p id="s">Grab the gold. Mind the rocks and the serpent.</p><button id="go">Set sail</button><small>Move the mouse, or use the up and down arrows. P pauses.</small></div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>

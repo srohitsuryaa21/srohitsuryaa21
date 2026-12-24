@@ -53,4 +53,8 @@ GuardCart sleeps when nobody visits, so its first load can take a minute.
 
 </details>
 
+## One last run
+
+<a href="https://srohitsuryaa21.github.io/srohitsuryaa21/"><img width="100%" src="assets/voyage/game.jpg" alt="One last run, a small sailing game. Grab the gold and mind the serpent. Click to play in your browser."></a>
+
 <sub>A fan’s nod to One Piece. All artwork here is original and [rendered in Python](voyage.py).</sub>
